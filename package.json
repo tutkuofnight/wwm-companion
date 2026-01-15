@@ -1,0 +1,23 @@
+{
+  "name": "winds-companion-v2",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun --cwd apps/web --env-file=../../.env --watch --hot src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@trpc/server": "^11.8.1",
+    "better-auth": "^1.4.10",
+    "zod": "^4.3.5"
+  }
+}

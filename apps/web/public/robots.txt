@@ -1,0 +1,19 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Allow: /src/assets/
+
+# Disallow administrative and sensitive areas
+Disallow: /admin
+Disallow: /settings
+Disallow: /auth
+Disallow: /api
+Disallow: /payment
+
+# Disallow private user content
+Disallow: /profile/
+Disallow: /my-requests
+
+# Host and Sitemap
+Host: https://windscompanion.com
+Sitemap: https://windscompanion.com/sitemap.xml
